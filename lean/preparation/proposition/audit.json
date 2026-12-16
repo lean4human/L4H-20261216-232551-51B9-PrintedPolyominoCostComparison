@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At order four the interval contains exactly the parameter two.",
+      "clause": "printed-1",
+      "conclusion": "At order eleven and parameter nine the unrounded strip term is between eighteen and nineteen, giving cost 123 below 133. The proposal faithfully preserves the refutable original comparison.",
+      "definitions": "Floor plus one on the positive real strip term implements the strict rounding even at integers.",
+      "dependencies": "Subtracting the parameter from the strip ratio gives a numerator equal to the parameter times the radical minus the parameter minus one, which is positive for parameters at least two.",
+      "hypotheses": "The parameter runs from two to the order minus two. The strip denominator is strictly positive throughout.",
+      "nonvacuity": "Parameter two is available at every order from four onward. A finite nonempty set of costs has a least member.",
+      "quantifiers": "At every order at least four both directions of the comparison are required.",
+      "scope_and_credit": "The August comment reports the conjectured behavior. The cited adjudication refutes it for the printed formula, whose rounding follows Soifer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At order four the interval contains exactly the parameter two.",
+      "clause": "printed-2",
+      "conclusion": "At order eleven and parameter nine the unrounded strip term is between eighteen and nineteen, giving cost 123 below 133. The proposal faithfully preserves the refutable original comparison.",
+      "definitions": "The natural infimum of the finite nonempty image is its minimum.",
+      "dependencies": "Subtracting the parameter from the strip ratio gives a numerator equal to the parameter times the radical minus the parameter minus one, which is positive for parameters at least two.",
+      "hypotheses": "The parameter runs from two to the order minus two. The strip denominator is strictly positive throughout.",
+      "nonvacuity": "Parameter two is available at every order from four onward. A finite nonempty set of costs has a least member.",
+      "quantifiers": "At every order at least four both directions of the comparison are required.",
+      "scope_and_credit": "The August comment reports the conjectured behavior. The cited adjudication refutes it for the printed formula, whose rounding follows Soifer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At order four the interval contains exactly the parameter two.",
+      "clause": "printed-3",
+      "conclusion": "At order eleven and parameter nine the unrounded strip term is between eighteen and nineteen, giving cost 123 below 133. The proposal faithfully preserves the refutable original comparison.",
+      "definitions": "Both bounds on the integer parameter are inclusive.",
+      "dependencies": "Subtracting the parameter from the strip ratio gives a numerator equal to the parameter times the radical minus the parameter minus one, which is positive for parameters at least two.",
+      "hypotheses": "The parameter runs from two to the order minus two. The strip denominator is strictly positive throughout.",
+      "nonvacuity": "Parameter two is available at every order from four onward. A finite nonempty set of costs has a least member.",
+      "quantifiers": "At every order at least four both directions of the comparison are required.",
+      "scope_and_credit": "The August comment reports the conjectured behavior. The cited adjudication refutes it for the printed formula, whose rounding follows Soifer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At order four the interval contains exactly the parameter two.",
+      "clause": "printed-4",
+      "conclusion": "At order eleven and parameter nine the unrounded strip term is between eighteen and nineteen, giving cost 123 below 133. The proposal faithfully preserves the refutable original comparison.",
+      "definitions": "The comparison is strict, so equality with the staircase cost is excluded.",
+      "dependencies": "Subtracting the parameter from the strip ratio gives a numerator equal to the parameter times the radical minus the parameter minus one, which is positive for parameters at least two.",
+      "hypotheses": "The parameter runs from two to the order minus two. The strip denominator is strictly positive throughout.",
+      "nonvacuity": "Parameter two is available at every order from four onward. A finite nonempty set of costs has a least member.",
+      "quantifiers": "At every order at least four both directions of the comparison are required.",
+      "scope_and_credit": "The August comment reports the conjectured behavior. The cited adjudication refutes it for the printed formula, whose rounding follows Soifer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At order four the interval contains exactly the parameter two.",
+      "clause": "printed-5",
+      "conclusion": "At order eleven and parameter nine the unrounded strip term is between eighteen and nineteen, giving cost 123 below 133. The proposal faithfully preserves the refutable original comparison.",
+      "definitions": "Only forty six and forty eight are listed below fifty.",
+      "dependencies": "Subtracting the parameter from the strip ratio gives a numerator equal to the parameter times the radical minus the parameter minus one, which is positive for parameters at least two.",
+      "hypotheses": "The parameter runs from two to the order minus two. The strip denominator is strictly positive throughout.",
+      "nonvacuity": "Parameter two is available at every order from four onward. A finite nonempty set of costs has a least member.",
+      "quantifiers": "At every order at least four both directions of the comparison are required.",
+      "scope_and_credit": "The August comment reports the conjectured behavior. The cited adjudication refutes it for the printed formula, whose rounding follows Soifer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At order four the interval contains exactly the parameter two.",
+      "clause": "printed-6",
+      "conclusion": "At order eleven and parameter nine the unrounded strip term is between eighteen and nineteen, giving cost 123 below 133. The proposal faithfully preserves the refutable original comparison.",
+      "definitions": "Every integer from fifty onward is included in the reported claim.",
+      "dependencies": "Subtracting the parameter from the strip ratio gives a numerator equal to the parameter times the radical minus the parameter minus one, which is positive for parameters at least two.",
+      "hypotheses": "The parameter runs from two to the order minus two. The strip denominator is strictly positive throughout.",
+      "nonvacuity": "Parameter two is available at every order from four onward. A finite nonempty set of costs has a least member.",
+      "quantifiers": "At every order at least four both directions of the comparison are required.",
+      "scope_and_credit": "The August comment reports the conjectured behavior. The cited adjudication refutes it for the printed formula, whose rounding follows Soifer.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "686ee09fd9df01e16bb99c8d1343298ee5a365e0a656d3f7627622474fa39660",
+  "repository": "lean4human/L4H-20261216-232551-51B9-PrintedPolyominoCostComparison",
+  "reviewer_operation": "site-review-FaR8-3ggsYyr7pfEBmaRoOn7lwb2IILgWnZyOp4oC3k",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "At every order at least four both directions of the comparison are required. At order eleven and parameter nine the unrounded strip term is between eighteen and nineteen, giving cost 123 below 133. The proposal faithfully preserves the refutable original comparison.",
+  "source_digest": "98b9cbad7b092d167804cdaa91adf8be1786866dcfdc399695fe2dab1cfb4780",
+  "target_id": "proposition"
+}
