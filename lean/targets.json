@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "582dece6014c0d532b1f50051567e89ff294f9bbd112765661d9f81ee7877c03",
-      "source": {
-        "revision": "e0f9b602c9e5727310668f02d6fa2f89821bb7c9",
-        "path": "README.md",
-        "sha256": "98b9cbad7b092d167804cdaa91adf8be1786866dcfdc399695fe2dab1cfb4780",
-        "authors": [
-          "Carolus"
-        ],
-        "locator": "Open Problem Garden, node 37327, comment 7011, August 1, 2011, finite comparison",
-        "prior_credit": "Carolus states the numerical claim in an August 2011 comment. Alexander Soifer defines the strict integer rounding used in the expression. The wording of the computations and the cost formula are preserved in the quotation."
-      },
       "reading": {
         "en": {
           "statement": "For each integer $n\\ge4$, the printed optimized cost satisfies $U(n)<n^2+n+1$ if and only if $n=46$, $n=48$, or $n\\ge50$.",
@@ -35,7 +23,43 @@
           "title": "原文多格骨牌代价的有限比较",
           "value": "核验印刷公式并记录它与原帖计算结果的差异。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At order four the parameter two is the only choice. Smaller orders are outside the finite comparison and do not affect the limits.",
+        "correspondence": {
+          "conclusion": "For each integer $n\\ge4$, the printed optimized cost satisfies $U(n)<n^2+n+1$ if and only if $n=46$, $n=48$, or $n\\ge50$.",
+          "correspondence": "At order eleven, the optimized cost is one hundred twenty-three, below the threshold one hundred thirty-three. The reported comparison excludes this order.",
+          "definitions": "The finite set of candidate costs has its minimum at the natural infimum. The least minimizing parameter is the smallest admissible parameter with that value.",
+          "hypotheses": "For $n\\ge4$, minimize over integers $2\\le k\\le n-2$. Write $\\lceil\\!\\lceil x\\rceil\\!\\rceil$ for the least integer strictly greater than $x$. The minimized expression is $(n-k)^2+k^2+2\\lceil\\!\\lceil (k+1)(n-k)(k^2-1)/(k^2+k-\\sqrt{2k+2})\\rceil\\!\\rceil$. This target uses the formula exactly as printed in comment 7011. Its reported computations disagree with that formula. At order eleven, the optimized cost is one hundred twenty-three, below the threshold one hundred thirty-three. The reported comparison excludes this order.",
+          "reviewer": "site-review-FaR8-3ggsYyr7pfEBmaRoOn7lwb2IILgWnZyOp4oC3k",
+          "scope": "Comment 7011 fixes the printed cost and integer range. The confirmed discrepancy concerns those exact quantities.",
+          "source_statement": "For each integer $n\\ge4$, the printed optimized cost satisfies $U(n)<n^2+n+1$ if and only if $n=46$, $n=48$, or $n\\ge50$."
+        },
+        "dependencies": "Natural floor plus one is the strict integer ceiling of the nonnegative argument. Soifer defines this strict rounding convention.",
+        "domains": "Integer orders at least four, integer parameters in the reported range, and real arithmetic inside the brackets.",
+        "evidence": {
+          "audit_sha256": "b94f81c03887cf9463d2551eb425c9d99ef04dd65bcb15bda14dc1640f3b9ce7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "686ee09fd9df01e16bb99c8d1343298ee5a365e0a656d3f7627622474fa39660"
+        },
+        "nonvacuity": "Parameter two is admissible for each order at least four, so both the minimum cost and least minimizing parameter exist.",
+        "preparer": "site-publication-e0f9b602c9e5727310668f02d6fa2f89821bb7c9",
+        "reviewer": "site-review-FaR8-3ggsYyr7pfEBmaRoOn7lwb2IILgWnZyOp4oC3k",
+        "source_sha256": "98b9cbad7b092d167804cdaa91adf8be1786866dcfdc399695fe2dab1cfb4780",
+        "target_digest": "582dece6014c0d532b1f50051567e89ff294f9bbd112765661d9f81ee7877c03"
+      },
+      "source": {
+        "authors": [
+          "Carolus"
+        ],
+        "locator": "Open Problem Garden, node 37327, comment 7011, August 1, 2011, finite comparison",
+        "path": "README.md",
+        "prior_credit": "Carolus states the numerical claim in an August 2011 comment. Alexander Soifer defines the strict integer rounding used in the expression. The wording of the computations and the cost formula are preserved in the quotation.",
+        "revision": "e0f9b602c9e5727310668f02d6fa2f89821bb7c9",
+        "sha256": "98b9cbad7b092d167804cdaa91adf8be1786866dcfdc399695fe2dab1cfb4780"
+      },
+      "state": "ready",
+      "target_digest": "582dece6014c0d532b1f50051567e89ff294f9bbd112765661d9f81ee7877c03"
     }
   }
 }
